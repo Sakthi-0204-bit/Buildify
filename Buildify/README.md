@@ -1,20 +1,97 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Buildify
 
-# Run and deploy your AI Studio app
+Build your business, beautifully.
 
-This contains everything you need to run your app locally.
+Buildify is an AI-powered platform that helps transform business ideas into structured, execution-ready ventures. It combines market research, strategic planning, branding, UI/UX guidance, and AI-assisted consultation in a single application.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1axlxXUBG1S8RnlocgHgsNTbXIIey9KHe
+---
+
+## What Buildify Does
+
+Buildify helps users to:
+
+* Validate business ideas using real-time market analysis
+* Generate step-by-step execution roadmaps
+* Create brand names, logos, and visual identity ideas
+* Produce AI-generated promotional videos
+* Interact with an AI assistant through chat or voice
+
+---
+
+## Tech Stack
+
+* Frontend: React 19 with TypeScript
+* Styling: Tailwind CSS
+* Animations: Framer Motion, GSAP
+* Graphics: WebGL (OGL)
+* AI Services: Google Gemini and Veo APIs
+
+---
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+* Node.js 18 or higher
+* npm or yarn
+* Google AI (Gemini) API key
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/buildify.git
+cd buildify
+```
+
+---
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3. Configure environment variables
+
+Create a `.env` file in the project root:
+
+```env
+VITE_GOOGLE_API_KEY=your_google_genai_api_key
+```
+
+---
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open your browser and navigate to:
+
+```
+http://localhost:5173
+```
+
+---
+
+## Feature Access
+
+* Free plan: Up to 3 projects, view-only access
+* Paid plans: Asset downloads, video generation, voice AI
+
+---
+
+## Intended Users
+
+* Students and academic projects
+* Startup founders
+* Hackathons and demos
+* Product and UI/UX teams
+
+---
+* Simplify it further for non-technical users
