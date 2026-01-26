@@ -94,4 +94,4 @@ http://localhost:5173
 * Product and UI/UX teams
 
 ---
-* Simplify it further for non-technical users
+
